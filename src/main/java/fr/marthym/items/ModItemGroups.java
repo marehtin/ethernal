@@ -1,0 +1,30 @@
+package fr.marthym.items;
+
+import fr.marthym.Ethernal;
+import fr.marthym.blocks.ModBlocks;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.ItemStack;
+
+public class ModItemGroups {
+
+    public static final ResourceKey<CreativeModeTab> ETHERNAL_TAB_KEY = ResourceKey.create(BuiltInRegistries.CREATIVE_MODE_TAB.key(), ResourceLocation.fromNamespaceAndPath(Ethernal.MOD_ID, "ethernal_tab"));
+    public static final CreativeModeTab ETHERNAL_TAB = FabricItemGroup.builder()
+            .icon(() -> new ItemStack(ModBlocks.ETHERNIUM_ORE.getItem().get()))
+            .title(Component.translatable("ethernal.creative_tab"))
+            .build();
+
+    public static void register(){
+        Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, ETHERNAL_TAB_KEY, ETHERNAL_TAB);
+        ItemGroupEvents.modifyEntriesEvent(ETHERNAL_TAB_KEY).register(itemGroup -> {
+            itemGroup.accept(ModBlocks.ETHERNIUM_ORE.getItem().get());
+        });
+    }
+
+}

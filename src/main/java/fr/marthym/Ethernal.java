@@ -1,24 +1,24 @@
 package fr.marthym;
 
+import fr.marthym.blocks.ModBlocks;
+import fr.marthym.items.ModItemGroups;
+import fr.marthym.items.ModItems;
 import net.fabricmc.api.ModInitializer;
-
-import net.minecraft.resources.ResourceLocation;
-
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
+import net.lcc.sollib.api.common.logger.SolLogger;
+import net.lcc.sollib.api.common.registry.SolModContainer;
 
 public class Ethernal implements ModInitializer {
 	public static final String MOD_ID = "ethernal";
 	public static final SolModContainer MOD = new SolModContainer("Ethernal", MOD_ID);
 
-	public static final Logger LOGGER = MOD.getLogger();
+	public static final SolLogger LOGGER = MOD.getLogger();
 
 	@Override
 	public void onInitialize() {
 		LOGGER.info("Welcome to Ethernal.");
+		ModItems.register();
+		ModBlocks.register();
+		ModItemGroups.register();
 	}
 
-	public static ResourceLocation id(String path) {
-		return ResourceLocation.fromNamespaceAndPath(MOD_ID, path);
-	}
 }
