@@ -1,4 +1,5 @@
 {
   "ethernal.creative_tab" : "Ethernal",
-  "ethernal.block.ethernium_ore": "Ethernium Ore"
+  "block.ethernal.ethernium_ore": "Ethernium Ore",
+  "block.ethernal.deepslate_ethernium_ore": "Deepslate Ethernium Ore"
 }
