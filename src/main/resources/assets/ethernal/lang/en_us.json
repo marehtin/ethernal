@@ -19,5 +19,7 @@
   "block.ethernal.luminous_sign" : "Luminous Sign",
   "block.ethernal.luminous_hanging_sign" : "Luminous Hanging Sign",
   "block.ethernal.luminous_sapling" : "Luminous Sapling",
-  "block.ethernal.luminous_leaves" : "Luminous Leaves"
+  "block.ethernal.rose_luminous_leaves" : "Rose Luminous Leaves",
+  "block.ethernal.orange_luminous_leaves" : "Orange Luminous Leaves",
+  "block.ethernal.yellow_luminous_leaves" : "Yellow Luminous Leaves"
 }

@@ -28,7 +28,9 @@ public class ModItemGroups {
             ModBlocks.LUMINOUS.addToBuildingTab((a, b) -> itemGroup.accept(b));
             ModBlocks.LUMINOUS.addToFunctionalTab((a, b) -> itemGroup.accept(b));
             itemGroup.accept(ModBlocks.LUMINOUS_SAPLING.get());
-            itemGroup.accept(ModBlocks.LUMINOUS_LEAVES.get());
+            itemGroup.accept(ModBlocks.ROSE_LUMINOUS_LEAVES.get());
+            itemGroup.accept(ModBlocks.ORANGE_LUMINOUS_LEAVES.get());
+            itemGroup.accept(ModBlocks.YELLOW_LUMINOUS_LEAVES.get());
             itemGroup.accept(ModItems.LUMINOUS_BOAT);
             itemGroup.accept(ModItems.LUMINOUS_CHEST_BOAT);
 

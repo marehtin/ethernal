@@ -23,6 +23,13 @@ public class ModTreePlacers {
                     new FoliagePlacerType<>(WeepingFoliagePlacer.CODEC)
             );
 
+    public static final FoliagePlacerType<GradientWeepingFoliagePlacer> GRADIENT_WEEPING_FOLIAGE_PLACER =
+            Registry.register(
+                    BuiltInRegistries.FOLIAGE_PLACER_TYPE,
+                    ResourceLocation.fromNamespaceAndPath(Ethernal.MOD_ID, "gradient_weeping_foliage_placer"),
+                    new FoliagePlacerType<>(GradientWeepingFoliagePlacer.CODEC)
+            );
+
     public static void register() {
     }
 

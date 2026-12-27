@@ -51,8 +51,12 @@ public class ModBlocks {
             copy(Blocks.OAK_PLANKS).mapColor(MapColor.COLOR_ORANGE);
     private static final FabricBlockSettings luminousPassableMaterial =
             copy(Blocks.OAK_SIGN).mapColor(MapColor.COLOR_ORANGE);
-    private static final FabricBlockSettings luminousLeafMaterial =
-            copy(Blocks.OAK_LEAVES).mapColor(MapColor.COLOR_PURPLE);
+    private static final FabricBlockSettings luminousRoseLeafMaterial =
+            copy(Blocks.OAK_LEAVES).mapColor(MapColor.COLOR_MAGENTA);
+    private static final FabricBlockSettings luminousOrangeLeafMaterial =
+            copy(Blocks.OAK_LEAVES).mapColor(MapColor.COLOR_ORANGE);
+    private static final FabricBlockSettings luminousYellowLeafMaterial =
+            copy(Blocks.OAK_LEAVES).mapColor(MapColor.COLOR_YELLOW);
     
 
     public static final BlockSetType luminousSetType = new BlockSetType("luminous");
@@ -94,8 +98,22 @@ public class ModBlocks {
             ));
 
 
-    public static final BlockHolder LUMINOUS_LEAVES = register("luminous_leaves",
-            () -> new LeavesBlock(luminousLeafMaterial))
+    public static final BlockHolder ROSE_LUMINOUS_LEAVES = register("rose_luminous_leaves",
+            () -> new LeavesBlock(luminousRoseLeafMaterial))
+            .withTags(BlockTags.LEAVES, BlockTags.MINEABLE_WITH_HOE)
+            .withItem(it -> it.withTags(ItemTags.LEAVES))
+            .withFlammability(5, 30)
+            .withModel(BlockModel.CUBE).cutout();
+
+    public static final BlockHolder ORANGE_LUMINOUS_LEAVES = register("orange_luminous_leaves",
+            () -> new LeavesBlock(luminousOrangeLeafMaterial))
+            .withTags(BlockTags.LEAVES, BlockTags.MINEABLE_WITH_HOE)
+            .withItem(it -> it.withTags(ItemTags.LEAVES))
+            .withFlammability(5, 30)
+            .withModel(BlockModel.CUBE).cutout();
+
+    public static final BlockHolder YELLOW_LUMINOUS_LEAVES = register("yellow_luminous_leaves",
+            () -> new LeavesBlock(luminousYellowLeafMaterial))
             .withTags(BlockTags.LEAVES, BlockTags.MINEABLE_WITH_HOE)
             .withItem(it -> it.withTags(ItemTags.LEAVES))
             .withFlammability(5, 30)

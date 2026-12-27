@@ -11,54 +11,88 @@
     },
     "dirt_provider": {
       "type": "minecraft:simple_state_provider",
-      "state": { "Name": "minecraft:dirt" }
+      "state": {
+        "Name": "minecraft:dirt"
+      }
     },
     "trunk_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
         "Name": "ethernal:luminous_log",
-        "Properties": { "axis": "y" }
+        "Properties": {
+          "axis": "y"
+        }
       }
     },
     "foliage_provider": {
-      "type": "minecraft:weighted_state_provider",
-      "entries": [
-        {
-          "weight": 100,
-          "data": {
-            "Name": "ethernal:luminous_leaves",
-            "Properties": {
-              "persistent": "false",
-              "distance": "7",
-              "waterlogged": "false"
-            }
-          }
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "ethernal:yellow_luminous_leaves",
+        "Properties": {
+          "persistent": "false",
+          "distance": "5",
+          "waterlogged": "false"
         }
-      ]
+      }
     },
     "trunk_placer": {
       "type": "ethernal:wide_trunk_placer",
-      "base_height": 16,
-      "height_rand_a": 4,
-      "height_rand_b": 2,
-      "base_radius": 2.2,
-      "branch_count": 13,
-      "branch_levels": 5,
-      "secondary_bark_chance": 0.0,
+      "base_height": 20,
+      "height_rand_a": 5,
+      "height_rand_b": 5,
+      "base_radius": 2,
+      "branch_count": 14,
+      "branch_levels": 4,
+      "secondary_bark_chance": 0,
       "secondary_bark_provider": {
         "type": "minecraft:simple_state_provider",
         "state": {
           "Name": "ethernal:luminous_log",
-          "Properties": { "axis": "y" }
+          "Properties": {
+            "axis": "y"
+          }
         }
       }
     },
     "foliage_placer": {
-      "type": "ethernal:weeping_foliage_placer",
-      "radius": 3,
+      "type": "ethernal:gradient_weeping_foliage_placer",
+      "radius": 4,
       "offset": 0,
-      "droop_length": 4,
-      "droop_chance": 0.45
+      "droop_length": 3,
+      "droop_chance": 0.45,
+      "top_foliage_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "ethernal:rose_luminous_leaves",
+          "Properties": {
+            "persistent": "false",
+            "distance": "7",
+            "waterlogged": "false"
+          }
+        }
+      },
+      "mid_foliage_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "ethernal:orange_luminous_leaves",
+          "Properties": {
+            "persistent": "false",
+            "distance": "7",
+            "waterlogged": "false"
+          }
+        }
+      },
+      "tip_foliage_provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "ethernal:yellow_luminous_leaves",
+          "Properties": {
+            "persistent": "false",
+            "distance": "7",
+            "waterlogged": "false"
+          }
+        }
+      }
     },
     "decorators": []
   }
