@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "ethernal:block/stripped_luminous_log_top",
+    "side": "ethernal:block/stripped_luminous_log"
+  }
+}

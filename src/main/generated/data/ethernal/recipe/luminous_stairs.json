@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "luminous_stairs",
+  "key": {
+    "#": {
+      "item": "ethernal:luminous_planks"
+    }
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "ethernal:luminous_stairs"
+  }
+}

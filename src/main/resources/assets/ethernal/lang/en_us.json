@@ -1,5 +1,23 @@
 {
   "ethernal.creative_tab" : "Ethernal",
   "block.ethernal.ethernium_ore": "Ethernium Ore",
-  "block.ethernal.deepslate_ethernium_ore": "Deepslate Ethernium Ore"
+  "block.ethernal.deepslate_ethernium_ore": "Deepslate Ethernium Ore",
+  "block.ethernal.luminous_log" : "Luminous Log",
+  "block.ethernal.stripped_luminous_log": "Stripped Luminous Log",
+  "block.ethernal.luminous_planks" : "Luminous Planks",
+  "block.ethernal.luminous_slab" : "Luminous Slab",
+  "block.ethernal.luminous_stairs" : "Luminous Stairs",
+  "block.ethernal.luminous_fence" : "Luminous Fence",
+  "block.ethernal.luminous_fence_gate" : "Luminous Fence Gate",
+  "block.ethernal.luminous_door" : "Luminous Door",
+  "block.ethernal.luminous_trapdoor" : "Luminous Trapdoor",
+  "block.ethernal.luminous_pressure_plate" : "Luminous Pressure Plates",
+  "item.ethernal.luminous_boat" : "Luminous Boat",
+  "item.ethernal.luminous_chest_boat" : "Luminous Chest Boat",
+  "block.ethernal.luminous_wood" : "Luminous Wood",
+  "block.ethernal.stripped_luminous_wood" : "Luminous Wood",
+  "block.ethernal.luminous_sign" : "Luminous Sign",
+  "block.ethernal.luminous_hanging_sign" : "Luminous Hanging Sign",
+  "block.ethernal.luminous_sapling" : "Luminous Sapling",
+  "block.ethernal.luminous_leaves" : "Luminous Leaves"
 }

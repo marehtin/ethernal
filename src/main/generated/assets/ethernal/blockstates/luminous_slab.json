@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ethernal:block/luminous_slab"
+    },
+    "type=double": {
+      "model": "ethernal:block/luminous_planks"
+    },
+    "type=top": {
+      "model": "ethernal:block/luminous_slab_top"
+    }
+  }
+}

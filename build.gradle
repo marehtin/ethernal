@@ -21,6 +21,10 @@ repositories {
 		name = "Modrinth"
 		url "https://api.modrinth.com/maven"
 	}
+	maven {
+		name = 'TerraformersMC'
+		url = 'https://maven.terraformersmc.com/'
+	}
 }
 
 fabricApi {
@@ -38,7 +42,7 @@ dependencies {
 
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
-
+	modImplementation "com.terraformersmc.terraform-api:terraform-wood-api-v1:11.0.0"
 	modImplementation "maven.modrinth:sollib:${sollib_version}"
 
 	modLocalRuntime "maven.modrinth:emi:${emi_version}"

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "ethernal:block/luminous_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "ethernal:block/luminous_log"
+    },
+    "axis=z": {
+      "model": "ethernal:block/luminous_log",
+      "x": 90
+    }
+  }
+}

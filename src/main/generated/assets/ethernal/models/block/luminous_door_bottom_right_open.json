@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_right_open",
+  "textures": {
+    "bottom": "ethernal:block/luminous_door_bottom",
+    "top": "ethernal:block/luminous_door_top"
+  }
+}

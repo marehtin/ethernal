@@ -3,6 +3,7 @@ package fr.marthym;
 import fr.marthym.blocks.ModBlocks;
 import fr.marthym.items.ModItemGroups;
 import fr.marthym.items.ModItems;
+import fr.marthym.worldgen.trees.ModTreePlacers;
 import net.fabricmc.api.ModInitializer;
 import net.lcc.sollib.api.common.logger.SolLogger;
 import net.lcc.sollib.api.common.registry.SolModContainer;
@@ -17,6 +18,7 @@ public class Ethernal implements ModInitializer {
 	public void onInitialize() {
 		LOGGER.info("Welcome to Ethernal.");
 		ModItems.register();
+		ModTreePlacers.register();
 		ModBlocks.register();
 		ModItemGroups.register();
 	}

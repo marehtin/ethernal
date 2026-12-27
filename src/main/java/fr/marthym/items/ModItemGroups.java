@@ -24,6 +24,14 @@ public class ModItemGroups {
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, ETHERNAL_TAB_KEY, ETHERNAL_TAB);
         ItemGroupEvents.modifyEntriesEvent(ETHERNAL_TAB_KEY).register(itemGroup -> {
             itemGroup.accept(ModBlocks.ETHERNIUM_ORE.getItem().get());
+
+            ModBlocks.LUMINOUS.addToBuildingTab((a, b) -> itemGroup.accept(b));
+            ModBlocks.LUMINOUS.addToFunctionalTab((a, b) -> itemGroup.accept(b));
+            itemGroup.accept(ModBlocks.LUMINOUS_SAPLING.get());
+            itemGroup.accept(ModBlocks.LUMINOUS_LEAVES.get());
+            itemGroup.accept(ModItems.LUMINOUS_BOAT);
+            itemGroup.accept(ModItems.LUMINOUS_CHEST_BOAT);
+
         });
     }
 

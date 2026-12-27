@@ -18,6 +18,9 @@
 		"main": [
 			"fr.marthym.Ethernal"
 		],
+		"client": [
+			"fr.marthym.EthernalClient"
+		],
 		"fabric-datagen": [
 			"fr.marthym.EthernalDataGenerator"
 		]
