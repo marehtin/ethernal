@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "ulustra_button",
+  "ingredients": [
+    {
+      "item": "ethernal:ulustra_planks"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ethernal:ulustra_button"
+  }
+}

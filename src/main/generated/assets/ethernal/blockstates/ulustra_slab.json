@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ethernal:block/ulustra_slab"
+    },
+    "type=double": {
+      "model": "ethernal:block/ulustra_planks"
+    },
+    "type=top": {
+      "model": "ethernal:block/ulustra_slab_top"
+    }
+  }
+}

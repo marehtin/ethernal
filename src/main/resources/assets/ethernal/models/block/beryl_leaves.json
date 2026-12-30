@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": { "all": "ethernal:block/beryl_leaves" }
+}

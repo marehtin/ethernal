@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ethernal:block/beryl_slab"
+    },
+    "type=double": {
+      "model": "ethernal:block/beryl_planks"
+    },
+    "type=top": {
+      "model": "ethernal:block/beryl_slab_top"
+    }
+  }
+}

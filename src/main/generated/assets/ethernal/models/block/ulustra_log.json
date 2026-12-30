@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "ethernal:block/ulustra_log_top",
+    "side": "ethernal:block/ulustra_log"
+  }
+}

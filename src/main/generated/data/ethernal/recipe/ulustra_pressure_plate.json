@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "ulustra_pressure_plate",
+  "key": {
+    "#": {
+      "item": "ethernal:ulustra_planks"
+    }
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ethernal:ulustra_pressure_plate"
+  }
+}

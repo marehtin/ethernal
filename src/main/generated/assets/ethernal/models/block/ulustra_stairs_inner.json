@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "ethernal:block/ulustra_planks",
+    "side": "ethernal:block/ulustra_planks",
+    "top": "ethernal:block/ulustra_planks"
+  }
+}

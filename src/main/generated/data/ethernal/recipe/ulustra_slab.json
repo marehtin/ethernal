@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "ulustra_slab",
+  "key": {
+    "#": {
+      "item": "ethernal:ulustra_planks"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "ethernal:ulustra_slab"
+  }
+}

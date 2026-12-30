@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left",
+  "textures": {
+    "bottom": "ethernal:block/beryl_door_bottom",
+    "top": "ethernal:block/beryl_door_top"
+  }
+}
