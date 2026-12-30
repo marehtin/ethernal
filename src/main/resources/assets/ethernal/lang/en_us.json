@@ -64,5 +64,15 @@
   "block.ethernal.beryl_sign" : "Beryl Sign",
   "block.ethernal.beryl_hanging_sign" : "Beryl Hanging Sign",
   "block.ethernal.beryl_button": "Beryl Button",
-  "block.ethernal.beryl_sapling" : "Beryl Sapling"
+  "block.ethernal.beryl_sapling" : "Beryl Sapling",
+  "block.ethernal.ether_soil": "Ether Soil",
+  "block.ethernal.blighted_grass_block": "Blighted Grass Block",
+  "block.ethernal.blighted_stone": "Blighted Stone",
+  "block.ethernal.blighted_stone_stairs": "Blighted Stone Stairs",
+  "block.ethernal.blighted_stone_slab": "Blighted Stone Slab",
+  "block.ethernal.blighted_stone_wall": "Blighted Stone Wall",
+  "block.ethernal.blighted_rock": "Blighted Rock",
+  "block.ethernal.blighted_rock_stairs": "Blighted Rock Stairs",
+  "block.ethernal.blighted_rock_slab": "Blighted Rock Slab",
+  "block.ethernal.blighted_rock_wall": "Blighted Rock Wall"
 }

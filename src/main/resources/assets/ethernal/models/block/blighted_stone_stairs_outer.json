@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "ethernal:block/blighted_stone",
+    "side": "ethernal:block/blighted_stone",
+    "top": "ethernal:block/blighted_stone"
+  }
+}

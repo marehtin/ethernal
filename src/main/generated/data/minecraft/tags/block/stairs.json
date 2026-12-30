@@ -1,7 +1,9 @@
 {
   "values": [
+    "ethernal:blighted_stone_stairs",
     "ethernal:luminous_stairs",
     "ethernal:beryl_stairs",
+    "ethernal:blighted_rock_stairs",
     "ethernal:ulustra_stairs"
   ]
 }

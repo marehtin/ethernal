@@ -8,10 +8,11 @@ import net.fabricmc.fabric.api.client.rendering.v1.ColorProviderRegistry;
 import net.minecraft.client.renderer.BiomeColors;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.resources.ResourceLocation; // ou ton Identifier SolLib si compatible
-import net.minecraft.world.level.FoliageColor;
+
 
 public class EthernalClient implements ClientModInitializer {
-    public static final int DEFAULT_REHTE_COLOR = 0xa36234;
+    public static final int DEFAULT_REHTE_FOLIAGE_COLOR = 0xa36234;
+    public static final int DEFAULT_REHTE_GRASS_COLOR = 0x4aab6a;
 
     @Override
     public void onInitializeClient() {
@@ -31,17 +32,30 @@ public class EthernalClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.YELLOW_LUMINOUS_LEAVES.get(), RenderType.cutoutMipped());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.BERYL_LEAVES.get(), RenderType.cutoutMipped());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.ULUSTRA_LEAVES.get(), RenderType.cutoutMipped());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.BLIGHTED_GRASS_BLOCK.get(), RenderType.cutoutMipped());
 
         ColorProviderRegistry.BLOCK.register((state, level, pos, tintIndex) -> {
             if (tintIndex != 0) return -1;
             if (level != null && pos != null) {
                 return BiomeColors.getAverageFoliageColor(level, pos);
             }
-            return DEFAULT_REHTE_COLOR;
+            return DEFAULT_REHTE_FOLIAGE_COLOR;
         }, ModBlocks.BERYL_LEAVES.get());
         ColorProviderRegistry.ITEM.register((stack, tintIndex) ->
-                        tintIndex == 0 ? DEFAULT_REHTE_COLOR : -1,
+                        tintIndex == 0 ? DEFAULT_REHTE_FOLIAGE_COLOR : -1,
                 ModBlocks.BERYL_LEAVES.get()
+        );
+
+        ColorProviderRegistry.BLOCK.register((state, level, pos, tintIndex) -> {
+            if (tintIndex != 0) return -1;
+            return (level != null && pos != null)
+                    ? BiomeColors.getAverageGrassColor(level, pos)
+                    : DEFAULT_REHTE_GRASS_COLOR;
+        }, ModBlocks.BLIGHTED_GRASS_BLOCK.get());
+
+        ColorProviderRegistry.ITEM.register((stack, tintIndex) ->
+                        tintIndex == 0 ? DEFAULT_REHTE_GRASS_COLOR : -1,
+                ModBlocks.BLIGHTED_GRASS_BLOCK.get()
         );
     }
 }

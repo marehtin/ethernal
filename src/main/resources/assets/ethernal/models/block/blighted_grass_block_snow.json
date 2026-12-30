@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "ethernal:block/ether_soil",
+    "particle": "ethernal:block/ether_soil",
+    "side": "ethernal:block/blighted_grass_block_snow",
+    "top": "ethernal:block/blighted_grass_block_top"
+  }
+}

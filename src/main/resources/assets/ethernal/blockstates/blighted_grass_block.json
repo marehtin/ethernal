@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "snowy=false": [
+      {
+        "model": "ethernal:block/blighted_grass_block"
+      },
+      {
+        "model": "ethernal:block/blighted_grass_block",
+        "y": 90
+      },
+      {
+        "model": "ethernal:block/blighted_grass_block",
+        "y": 180
+      },
+      {
+        "model": "ethernal:block/blighted_grass_block",
+        "y": 270
+      }
+    ],
+    "snowy=true": {
+      "model": "ethernal:block/blighted_grass_block_snow"
+    }
+  }
+}

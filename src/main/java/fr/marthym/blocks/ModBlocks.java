@@ -8,14 +8,8 @@ import net.fabricmc.fabric.api.object.builder.v1.block.type.WoodTypeBuilder;
 import net.lcc.sollib.api.common.registry.data.block.BlockModel;
 import net.lcc.sollib.api.common.registry.holder.BlockHolder;
 import net.lcc.sollib.api.common.registry.holder.WoodSetHolder;
-import net.lcc.sollib.core.Identifier;
-import net.minecraft.core.Registry;
-import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
-import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
@@ -24,8 +18,6 @@ import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.MapColor;
 
 import java.util.function.Supplier;
-
-import static fr.marthym.Ethernal.MOD_ID;
 
 public class ModBlocks {
 
@@ -87,6 +79,15 @@ public class ModBlocks {
         LUMINOUS.getTrapdoor().cutout();
         ULUSTRA.getTrapdoor().cutout();
         BERYL.getTrapdoor().cutout();
+
+
+        BLIGHTED_STONE_STAIRS.getItem().withTags(ItemTags.STAIRS);
+        BLIGHTED_STONE_SLAB.getItem().withTags(ItemTags.SLABS);
+        BLIGHTED_STONE_WALL.getItem().withTags(ItemTags.WALLS);
+
+        BLIGHTED_ROCK_STAIRS.getItem().withTags(ItemTags.STAIRS);
+        BLIGHTED_ROCK_SLAB.getItem().withTags(ItemTags.SLABS);
+        BLIGHTED_ROCK_WALL.getItem().withTags(ItemTags.WALLS);
     }
 
     public static final BlockHolder ETHERNIUM_ORE =
@@ -225,6 +226,62 @@ public class ModBlocks {
                             .strength(0.25F, 1.0F)
             )).withItem().withModel(BlockModel.CUBE);
 
+    public static final BlockHolder BLIGHTED_GRASS_BLOCK = Ethernal.MOD.register(BlockHolder.class, "blighted_grass_block", () ->
+            new BlightedGrassBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.DIRT)
+                            .mapColor(MapColor.COLOR_BROWN)
+                            .sound(SoundType.MOSS)
+            )).withItem().withTags(BlockTags.DIRT, BlockTags.MINEABLE_WITH_SHOVEL);
+
+    public static final BlockHolder ETHER_SOIL = Ethernal.MOD.register(BlockHolder.class, "ether_soil", () ->
+            new Block(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.DIRT)
+                            .mapColor(MapColor.COLOR_BROWN)
+                            .sound(SoundType.ROOTED_DIRT)
+            )).withItem().withModel(BlockModel.CUBE).withTags(BlockTags.DIRT, BlockTags.MINEABLE_WITH_SHOVEL);
+
+    public static final BlockHolder BLIGHTED_STONE = Ethernal.MOD.register(BlockHolder.class, "blighted_stone", () ->
+            new Block(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE)
+                            .mapColor(MapColor.COLOR_ORANGE)
+            )).withItem().withModel(BlockModel.CUBE).withTags(BlockTags.MINEABLE_WITH_PICKAXE);
+
+    public static final BlockHolder BLIGHTED_STONE_STAIRS = Ethernal.MOD.register(BlockHolder.class, "blighted_stone_stairs", () ->
+            new StairBlock(
+                    BLIGHTED_STONE.get().defaultBlockState(),
+                    BlockBehaviour.Properties.ofFullCopy(BLIGHTED_STONE.get())
+            )).withItem().withModel(BlockModel.STAIRS).withTags(BlockTags.STAIRS, BlockTags.MINEABLE_WITH_PICKAXE);
+
+    public static final BlockHolder BLIGHTED_STONE_SLAB = Ethernal.MOD.register(BlockHolder.class, "blighted_stone_slab", () ->
+            new SlabBlock(
+                    BlockBehaviour.Properties.ofFullCopy(BLIGHTED_STONE.get())
+            )).withItem().withModel(BlockModel.SLAB).withTags(BlockTags.SLABS, BlockTags.MINEABLE_WITH_PICKAXE);
+
+    public static final BlockHolder BLIGHTED_STONE_WALL = Ethernal.MOD.register(BlockHolder.class, "blighted_stone_wall", () ->
+            new WallBlock(
+                    BlockBehaviour.Properties.ofFullCopy(BLIGHTED_STONE.get())
+            )).withItem().withModel(BlockModel.WALL).withTags(BlockTags.WALLS, BlockTags.MINEABLE_WITH_PICKAXE);
+
+    public static final BlockHolder BLIGHTED_ROCK = Ethernal.MOD.register(BlockHolder.class, "blighted_rock", () ->
+            new Block(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.COBBLED_DEEPSLATE)
+            )).withItem().withModel(BlockModel.CUBE).withTags(BlockTags.MINEABLE_WITH_PICKAXE);
+
+    public static final BlockHolder BLIGHTED_ROCK_STAIRS = Ethernal.MOD.register(BlockHolder.class, "blighted_rock_stairs", () ->
+            new StairBlock(
+                    BLIGHTED_ROCK.get().defaultBlockState(),
+                    BlockBehaviour.Properties.ofFullCopy(BLIGHTED_ROCK.get())
+            )).withItem().withModel(BlockModel.STAIRS).withTags(BlockTags.STAIRS, BlockTags.MINEABLE_WITH_PICKAXE);
+
+    public static final BlockHolder BLIGHTED_ROCK_SLAB = Ethernal.MOD.register(BlockHolder.class, "blighted_rock_slab", () ->
+            new SlabBlock(
+                    BlockBehaviour.Properties.ofFullCopy(BLIGHTED_ROCK.get())
+            )).withItem().withModel(BlockModel.SLAB).withTags(BlockTags.SLABS, BlockTags.MINEABLE_WITH_PICKAXE);
+
+    public static final BlockHolder BLIGHTED_ROCK_WALL = Ethernal.MOD.register(BlockHolder.class, "blighted_rock_wall", () ->
+            new WallBlock(
+                    BlockBehaviour.Properties.ofFullCopy(BLIGHTED_ROCK.get())
+            )).withItem().withModel(BlockModel.WALL).withTags(BlockTags.WALLS, BlockTags.MINEABLE_WITH_PICKAXE);
 
 
 }

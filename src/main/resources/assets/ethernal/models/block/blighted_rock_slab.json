@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "ethernal:block/blighted_rock",
+    "side": "ethernal:block/blighted_rock",
+    "top": "ethernal:block/blighted_rock"
+  }
+}

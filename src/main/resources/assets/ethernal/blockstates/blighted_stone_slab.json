@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ethernal:block/blighted_stone_slab"
+    },
+    "type=double": {
+      "model": "ethernal:block/blighted_stone"
+    },
+    "type=top": {
+      "model": "ethernal:block/blighted_stone_slab_top"
+    }
+  }
+}

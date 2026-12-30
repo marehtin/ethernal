@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "ethernal:item/luminous_boat"
+    "layer0": "ethernal:item/ulustra_chest_boat"
   }
 }

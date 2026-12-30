@@ -49,6 +49,18 @@ public class ModItemGroups {
             itemGroup.accept(ModItems.ULUSTRA_BOAT);
             itemGroup.accept(ModItems.ULUSTRA_CHEST_BOAT);
 
+
+            itemGroup.accept(ModBlocks.BLIGHTED_GRASS_BLOCK.get());
+            itemGroup.accept(ModBlocks.ETHER_SOIL.get());
+            itemGroup.accept(ModBlocks.BLIGHTED_STONE.get());
+            itemGroup.accept(ModBlocks.BLIGHTED_STONE_SLAB.get());
+            itemGroup.accept(ModBlocks.BLIGHTED_STONE_STAIRS.get());
+            itemGroup.accept(ModBlocks.BLIGHTED_STONE_WALL.get());
+            itemGroup.accept(ModBlocks.BLIGHTED_ROCK.get());
+            itemGroup.accept(ModBlocks.BLIGHTED_ROCK_SLAB.get());
+            itemGroup.accept(ModBlocks.BLIGHTED_ROCK_STAIRS.get());
+            itemGroup.accept(ModBlocks.BLIGHTED_ROCK_WALL.get());
+
         });
     }
 
