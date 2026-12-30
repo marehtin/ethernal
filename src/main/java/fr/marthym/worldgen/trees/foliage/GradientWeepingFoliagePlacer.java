@@ -1,8 +1,9 @@
-package fr.marthym.worldgen.trees;
+package fr.marthym.worldgen.trees.foliage;
 
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
+import fr.marthym.worldgen.trees.ModTreePlacers;
 import net.minecraft.core.BlockPos;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.valueproviders.IntProvider;

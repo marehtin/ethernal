@@ -1,7 +1,9 @@
 {
   "values": [
-    "ethernal:yellow_luminous_leaves",
     "ethernal:orange_luminous_leaves",
+    "ethernal:yellow_luminous_leaves",
+    "ethernal:beryl_leaves",
+    "ethernal:ulustra_leaves",
     "ethernal:rose_luminous_leaves"
   ]
 }

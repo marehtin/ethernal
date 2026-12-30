@@ -1,8 +1,8 @@
 {
   "values": [
-    "ethernal:luminous_wood",
     "ethernal:luminous_log",
     "ethernal:stripped_luminous_log",
-    "ethernal:stripped_luminous_wood"
+    "ethernal:stripped_luminous_wood",
+    "ethernal:luminous_wood"
   ]
 }

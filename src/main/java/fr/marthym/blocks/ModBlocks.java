@@ -16,10 +16,7 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.LeavesBlock;
-import net.minecraft.world.level.block.SaplingBlock;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
@@ -62,10 +59,34 @@ public class ModBlocks {
     public static final BlockSetType luminousSetType = new BlockSetType("luminous");
     public static final WoodType luminousWoodType = new WoodTypeBuilder().register(Ethernal.MOD.makeID("luminous"), luminousSetType);
 
+    public static final BlockSetType berylSetType = new BlockSetType("beryl");
+    public static final WoodType berylWoodType = new WoodTypeBuilder().register(Ethernal.MOD.makeID("beryl"), berylSetType);
 
+    public static final BlockSetType ulustraSetType = new BlockSetType("ulustra");
+    public static final WoodType ulustraWoodType = new WoodTypeBuilder().register(Ethernal.MOD.makeID("ulustra"), ulustraSetType);
+
+    private static final FabricBlockSettings berylWoodMaterial =
+            copy(Blocks.OAK_LOG).mapColor(MapColor.COLOR_BROWN);
+    private static final FabricBlockSettings berylPlankMaterial =
+            copy(Blocks.OAK_PLANKS).mapColor(MapColor.TERRACOTTA_GREEN);
+    private static final FabricBlockSettings berylPassableMaterial =
+            copy(Blocks.OAK_SIGN).mapColor(MapColor.TERRACOTTA_GREEN);
+    private static final FabricBlockSettings berylLeafMaterial =
+            copy(Blocks.OAK_LEAVES).mapColor(MapColor.TERRACOTTA_ORANGE);
+
+    private static final FabricBlockSettings ulustraWoodMaterial =
+            copy(Blocks.OAK_LOG).mapColor(MapColor.COLOR_BROWN);
+    private static final FabricBlockSettings ulustraPlankMaterial =
+            copy(Blocks.OAK_PLANKS).mapColor(MapColor.COLOR_LIGHT_BLUE);
+    private static final FabricBlockSettings ulustraPassableMaterial =
+            copy(Blocks.OAK_SIGN).mapColor(MapColor.COLOR_LIGHT_BLUE);
+    private static final FabricBlockSettings ulustraLeafMaterial =
+            copy(Blocks.OAK_LEAVES).mapColor(MapColor.COLOR_PURPLE);
 
     public static void register() {
         LUMINOUS.getTrapdoor().cutout();
+        ULUSTRA.getTrapdoor().cutout();
+        BERYL.getTrapdoor().cutout();
     }
 
     public static final BlockHolder ETHERNIUM_ORE =
@@ -126,14 +147,84 @@ public class ModBlocks {
             .withItem(it -> it.withTags(ItemTags.SAPLINGS))
             .dropsSelf();
 
-    public static final BlockHolder POTTED_PREAM_SAPLING = register("potted_luminous_sapling",
+    public static final BlockHolder POTTED_LUMINOUS_SAPLING = register("potted_luminous_sapling",
             () -> Blocks.flowerPot(LUMINOUS_SAPLING.get()))
             .withModel(BlockModel.CROSS_POTTED).cutout()
             .withTags(BlockTags.FLOWER_POTS);
-    private static Block registerBlock(String name, Block block) {
-        ResourceLocation id = Identifier.of(MOD_ID, name);
-        Registry.register(BuiltInRegistries.ITEM, id, new BlockItem(block, new Item.Properties()));
-        return Registry.register(BuiltInRegistries.BLOCK, id, block);
-    }
+
+    // BOIS BERYL
+    public static final WoodSetHolder BERYL =
+            Ethernal.MOD.register(WoodSetHolder.class, "beryl",
+                    WoodSetHolder.of(
+                            berylSetType,
+                            berylWoodType,
+                            berylWoodMaterial,
+                            berylPlankMaterial,
+                            berylPassableMaterial,
+                            ModTags.Items.BERYL_LOGS
+                    ));
+
+
+    public static final BlockHolder BERYL_LEAVES = register("beryl_leaves",
+            () -> new LeavesBlock(berylLeafMaterial))
+            .withTags(BlockTags.LEAVES, BlockTags.MINEABLE_WITH_HOE)
+            .withItem(it -> it.withTags(ItemTags.LEAVES))
+            .withFlammability(5, 30)
+            .cutout();
+
+    public static final BlockHolder BERYL_SAPLING = register("beryl_sapling",
+            () -> new SaplingBlock(ModTreeGrowers.BERYL, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)))
+            .withModel(BlockModel.CROSS).cutout()
+            .withTags(BlockTags.SAPLINGS)
+            .withItem(it -> it.withTags(ItemTags.SAPLINGS))
+            .dropsSelf();
+
+    public static final BlockHolder POTTED_BERYL_SAPLING = register("potted_beryl_sapling",
+            () -> Blocks.flowerPot(BERYL_SAPLING.get()))
+            .withModel(BlockModel.CROSS_POTTED).cutout()
+            .withTags(BlockTags.FLOWER_POTS);
+
+    // BOIS BERYL
+    public static final WoodSetHolder ULUSTRA =
+            Ethernal.MOD.register(WoodSetHolder.class, "ulustra",
+                    WoodSetHolder.of(
+                            ulustraSetType,
+                            ulustraWoodType,
+                            ulustraWoodMaterial,
+                            ulustraPlankMaterial,
+                            ulustraPassableMaterial,
+                            ModTags.Items.ULUSTRA_LOGS
+                    ));
+
+
+    public static final BlockHolder ULUSTRA_LEAVES = register("ulustra_leaves",
+            () -> new LeavesBlock(ulustraLeafMaterial))
+            .withTags(BlockTags.LEAVES, BlockTags.MINEABLE_WITH_HOE)
+            .withItem(it -> it.withTags(ItemTags.LEAVES))
+            .withFlammability(5, 30)
+            .withModel(BlockModel.CUBE).cutout();
+
+    public static final BlockHolder ULUSTRA_SAPLING = register("ulustra_sapling",
+            () -> new SaplingBlock(ModTreeGrowers.ULUSTRA, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)))
+            .withModel(BlockModel.CROSS).cutout()
+            .withTags(BlockTags.SAPLINGS)
+            .withItem(it -> it.withTags(ItemTags.SAPLINGS))
+            .dropsSelf();
+
+    public static final BlockHolder POTTED_ULUSTRA_SAPLING = register("potted_ulustra_sapling",
+            () -> Blocks.flowerPot(ULUSTRA_SAPLING.get()))
+            .withModel(BlockModel.CROSS_POTTED).cutout()
+            .withTags(BlockTags.FLOWER_POTS);
+
+    public static final BlockHolder ULUSTRA_FRUIT =
+            Ethernal.MOD.register(BlockHolder.class, "ulustra_fruit", () -> new Block(
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.CRIMSON_STEM)
+                            .instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops()
+                            .strength(0.25F, 1.0F)
+            )).withItem().withModel(BlockModel.CUBE);
+
+
 
 }

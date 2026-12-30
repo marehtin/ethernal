@@ -1,6 +1,10 @@
 {
   "values": [
+    "ethernal:beryl_hanging_sign",
+    "ethernal:ulustra_wall_hanging_sign",
     "ethernal:luminous_hanging_sign",
-    "ethernal:luminous_wall_hanging_sign"
+    "ethernal:ulustra_hanging_sign",
+    "ethernal:luminous_wall_hanging_sign",
+    "ethernal:beryl_wall_hanging_sign"
   ]
 }

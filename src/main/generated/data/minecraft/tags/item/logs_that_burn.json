@@ -1,8 +1,16 @@
 {
   "values": [
-    "ethernal:luminous_wood",
     "ethernal:luminous_log",
+    "ethernal:stripped_ulustra_log",
     "ethernal:stripped_luminous_log",
-    "ethernal:stripped_luminous_wood"
+    "ethernal:beryl_wood",
+    "ethernal:stripped_ulustra_wood",
+    "ethernal:stripped_luminous_wood",
+    "ethernal:stripped_beryl_wood",
+    "ethernal:stripped_beryl_log",
+    "ethernal:ulustra_wood",
+    "ethernal:beryl_log",
+    "ethernal:ulustra_log",
+    "ethernal:luminous_wood"
   ]
 }

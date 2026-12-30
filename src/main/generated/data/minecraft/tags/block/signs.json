@@ -1,6 +1,10 @@
 {
   "values": [
     "ethernal:luminous_wall_sign",
-    "ethernal:luminous_sign"
+    "ethernal:beryl_sign",
+    "ethernal:ulustra_sign",
+    "ethernal:ulustra_wall_sign",
+    "ethernal:luminous_sign",
+    "ethernal:beryl_wall_sign"
   ]
 }

@@ -1,6 +1,10 @@
 {
   "values": [
+    "ethernal:ulustra_fence_gate",
+    "ethernal:ulustra_fence",
+    "ethernal:beryl_fence_gate",
+    "ethernal:luminous_fence_gate",
     "ethernal:luminous_fence",
-    "ethernal:luminous_fence_gate"
+    "ethernal:beryl_fence"
   ]
 }

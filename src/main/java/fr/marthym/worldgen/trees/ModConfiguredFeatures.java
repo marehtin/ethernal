@@ -13,4 +13,16 @@ public class ModConfiguredFeatures {
                     Registries.CONFIGURED_FEATURE,
                     Identifier.of(Ethernal.MOD_ID, "luminous")
             );
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> BERYL =
+            ResourceKey.create(
+                    Registries.CONFIGURED_FEATURE,
+                    Identifier.of(Ethernal.MOD_ID, "beryl")
+            );
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ULUSTRA =
+            ResourceKey.create(
+                    Registries.CONFIGURED_FEATURE,
+                    Identifier.of(Ethernal.MOD_ID, "ulustra")
+            );
 }

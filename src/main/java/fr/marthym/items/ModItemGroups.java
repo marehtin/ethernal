@@ -34,6 +34,21 @@ public class ModItemGroups {
             itemGroup.accept(ModItems.LUMINOUS_BOAT);
             itemGroup.accept(ModItems.LUMINOUS_CHEST_BOAT);
 
+            ModBlocks.BERYL.addToBuildingTab((a, b) -> itemGroup.accept(b));
+            ModBlocks.BERYL.addToFunctionalTab((a, b) -> itemGroup.accept(b));
+            itemGroup.accept(ModBlocks.BERYL_SAPLING.get());
+            itemGroup.accept(ModBlocks.BERYL_LEAVES.get());
+            itemGroup.accept(ModItems.BERYL_BOAT);
+            itemGroup.accept(ModItems.BERYL_CHEST_BOAT);
+
+            ModBlocks.ULUSTRA.addToBuildingTab((a, b) -> itemGroup.accept(b));
+            ModBlocks.ULUSTRA.addToFunctionalTab((a, b) -> itemGroup.accept(b));
+            itemGroup.accept(ModBlocks.ULUSTRA_SAPLING.get());
+            itemGroup.accept(ModBlocks.ULUSTRA_LEAVES.get());
+            itemGroup.accept(ModBlocks.ULUSTRA_FRUIT.get());
+            itemGroup.accept(ModItems.ULUSTRA_BOAT);
+            itemGroup.accept(ModItems.ULUSTRA_CHEST_BOAT);
+
         });
     }
 

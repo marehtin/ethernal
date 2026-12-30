@@ -1,4 +1,4 @@
-package fr.marthym.worldgen.trees;
+package fr.marthym.worldgen.trees.trunk;
 
 import com.google.common.collect.Lists;
 import com.mojang.serialization.Codec;

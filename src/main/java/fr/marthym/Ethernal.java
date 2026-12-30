@@ -1,6 +1,7 @@
 package fr.marthym;
 
 import fr.marthym.blocks.ModBlocks;
+import fr.marthym.entity.ModBoats;
 import fr.marthym.items.ModItemGroups;
 import fr.marthym.items.ModItems;
 import fr.marthym.worldgen.trees.ModTreePlacers;
@@ -20,6 +21,7 @@ public class Ethernal implements ModInitializer {
 		ModItems.register();
 		ModTreePlacers.register();
 		ModBlocks.register();
+		ModBoats.registerBoats();
 		ModItemGroups.register();
 	}
 
